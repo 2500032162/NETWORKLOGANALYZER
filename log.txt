@@ -1,0 +1,6 @@
+192.168.1.10 SUCCESS User login successful
+192.168.1.11 FAILED Invalid password
+192.168.1.10 SUCCESS User login successful
+192.168.1.12 FAILED Account locked
+192.168.1.13 SUCCESS Login accepted
+192.168.1.11 FAILED Wrong credentials
